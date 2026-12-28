@@ -1,0 +1,19 @@
+{
+  "name": "تسليم طوارئ الجراحة",
+  "short_name": "تسليم الجراحة",
+  "description": "أداة توثيق سريري سريعة لحالات اشتباه التهاب الزائدة الدودية الحاد",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f6",
+  "theme_color": "#0f5c5c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
